@@ -1,0 +1,33 @@
+function:-A function in JavaScript is a reusable block of code that is designed to perform a specific task or calculate a value
+
+Function Declaration :-
+ ex:- 
+ function abcd(){
+
+ }
+ abcd()
+
+
+Function Expression :-
+ ex:- let fnc = function (){
+
+ }
+ console.log(fnc)
+
+
+Fat Arrow Function :-
+ ex:- let fnc = ()->{
+
+ }
+ console.log(fnc)
+
+
+Parameters or Arguments :-
+   a parameter is a variable defined in a function's declaration, acting as a placeholder, while an argument is the actual value passed to the function when it is called or invoked. 
+
+   ex-// 'a' and 'b' are parameters
+      function add(a, b) {
+      return a + b;
+    }
+    // 5 and 3 are arguments
+    let result = add(5, 3);
